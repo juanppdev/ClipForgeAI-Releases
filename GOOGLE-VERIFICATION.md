@@ -1,13 +1,13 @@
 # ClipForge AI · K5.4 — Google OAuth verification dossier
 
-**Status: DRAFT FOR REVIEW — not submitted to Google**  
+**Status: PREPARATION — not submitted to Google**  
 Application: ClipForge AI, desktop for Windows, version 0.1.9 tested by developer.  
 Project: MundoCode (independent developer Juan Pablo Patiño Lopez).  
 Contact: juanppdev@gmail.com.  
 Intended availability: free public beta. No paid plan at launch.  
-Proposed homepage: https://juanppdev.github.io/ClipForgeAI-Releases/  
-Proposed privacy URL: https://juanppdev.github.io/ClipForgeAI-Releases/privacy.html  
-Proposed terms URL: https://juanppdev.github.io/ClipForgeAI-Releases/terms.html  
+Homepage: https://juanppdev.github.io/ClipForgeAI-Releases/  
+Privacy URL: https://juanppdev.github.io/ClipForgeAI-Releases/privacy.html  
+Terms URL: https://juanppdev.github.io/ClipForgeAI-Releases/terms.html  
 These URLs must serve the approved documents before submission. Confirm domain eligibility and ownership in Google. A GitHub Pages URL alone is not proof of OAuth domain ownership.
 
 ## Application description (English draft)

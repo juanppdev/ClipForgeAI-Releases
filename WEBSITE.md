@@ -1,25 +1,23 @@
 # ClipForge AI · K5.4 — Preparación de verificación OAuth pública
 
-**Estado:** borrador. K5.3 (0.1.9) validada por el desarrollador el 26 de diciembre de 2026. La web y la distribución pública todavía no están aprobadas. Responsable y contacto público autorizados: Juan Pablo Patiño Lopez (MundoCode), juanppdev@gmail.com. Primera distribución prevista: beta gratuita, con posibilidad de planes de pago futuros.
+**Estado:** preparación de la beta. K5.3 (0.1.9) validada por el desarrollador el 26 de diciembre de 2026. GitHub Pages está operativo. El titular confirmó que el profesional revisó y aprobó los textos existentes sin modificaciones; se prepara su versión editorial para beta. No se ha certificado su cumplimiento ni aprobado la distribución pública. Responsable y contacto público autorizados: Juan Pablo Patiño Lopez (MundoCode), juanppdev@gmail.com. Primera distribución prevista: beta gratuita, con posibilidad de planes de pago futuros.
 
 ## K.5.5 — Dominio y revisión
 
-URL elegida: https://juanppdev.github.io/ClipForgeAI-Releases/ (prevista, no se presupone que esté publicada ni que Google acepte este dominio). Confirmar que Google permite verificar el sitio y su dominio autorizado. En caso contrario, elegir un dominio propio bajo control del responsable y configurar DNS y GitHub Pages.
+URL elegida: https://juanppdev.github.io/ClipForgeAI-Releases/ (web accesible por HTTPS; la aceptación de ese dominio por Google no está confirmada). Confirmar que Google permite verificar el sitio y su dominio autorizado. En caso contrario, elegir un dominio propio bajo control del responsable y configurar DNS y GitHub Pages.
 
 Antes de publicar como política vigente:
 - [x] Validación técnica y funcional de K5.1 comunicada por el desarrollador.
-- [ ] Revisión jurídica de privacidad y términos: bases, destinatarios, transferencias, soporte, alojamiento, derechos y plazos, licencia de distribución y aviso legal (Impressum) si corresponde. No publicar una dirección personal sin autorización.
+- [x] Revisión profesional de los textos existentes confirmada por el titular; no se dispone de informe jurídico independiente.
+- [ ] Documentar, antes de distribución pública, las determinaciones concretas de alojamiento, bases aplicables, destinatarios y transferencias, y si corresponde Impressum. El titular indicó que no dispone de ese aviso. No inferir una exención ni publicar una dirección personal sin autorización.
 - [x] Aceptación previa verificada por el desarrollador en K5.3 (0.1.9), incluido bloqueo de funciones de YouTube, conservación de conexiones y persistencia. La autorización de Google no equivale por sí sola a aceptar esta política.
-- [x] Plazo ordinario propuesto de soporte elegido: eliminación cuando ya no sea necesaria, máximo de 90 días desde la resolución. La revisión jurídica y su puesta en práctica siguen pendientes.
+- [x] Plazo ordinario propuesto de soporte elegido: eliminación cuando ya no sea necesaria, máximo de 90 días desde la resolución. El titular aprobó el plazo; queda aplicarlo operativamente.
 - [ ] Comprobar las licencias y avisos de los componentes redistribuidos (incluidos Python, FFmpeg y los modelos que se distribuyan).
 
 ## K.5.6 — GitHub Pages
 
-Solo después de cerrar la revisión de la web:
-1. Integrar la rama `website-k4-draft` a main revisando el diff. No sobrescribir otros cambios.
-2. En Settings → Pages → Build and deployment, elegir Deploy from a branch, main, /docs y Save.
-3. Abrir la portada, privacy.html, terms.html y support.html por HTTPS sin sesión. Confirmar que el sitio es accesible y que los enlaces funcionan.
-4. Si Google pide demostrar propiedad del dominio, seguir el método que permita para la propiedad correspondiente en Search Console; si ofrece archivo HTML, usar el archivo exacto generado por Google, sin inventar su contenido. No confundir propiedad de una URL con aceptación de un dominio autorizado por OAuth.
+La primera web ya se integró en main y se comprobó su acceso. Revisar e integrar la rama de actualización legal cuando el titular apruebe los cambios editoriales. En Settings → Pages comprobar que se mantiene main /docs. Verificar de nuevo portada, privacy.html, terms.html y support.html por HTTPS sin sesión.
+Si Google pide demostrar propiedad del dominio, seguir el método que permita para la propiedad correspondiente en Search Console; si ofrece archivo HTML, usar el archivo exacto generado por Google, sin inventar su contenido. No confundir propiedad de una URL con aceptación de un dominio autorizado por OAuth.
 
 ## K.5.7 — Google Auth Platform
 
@@ -61,13 +59,13 @@ El parámetro --public del script de configuración valida los requisitos locale
 
 - [x] Textos de privacidad, condiciones, soporte y portada actualizados para revisión.
 - [x] Justificaciones de scopes y guía de demostración preparadas en [GOOGLE-VERIFICATION.md](GOOGLE-VERIFICATION.md).
-- [ ] Profesional revisa RGPD, alcance de licencia beta, aviso legal (incluido §5 DDG si procede), proveedores, plazos y mecanismos de transferencias.
-- [ ] Responsable aprueba texto definitivo y cualquier dato público adicional. No se debe publicar una dirección privada sin autorización.
+- [x] El titular confirmó que el profesional aprobó los textos existentes sin cambios.
+- [ ] Confirmar cambios editoriales de la versión para beta y la decisión sobre aviso legal (incluido §5 DDG si procede); el titular no dispone de Impressum. Completar detalles de transferencias, alojamiento y licencia que sean aplicables. No se debe publicar una dirección privada sin autorización.
 - [ ] Aplicar en la gestión real del correo el plazo elegido y comprobar derechos de los usuarios.
 
-## K.5.16 — Publicar y acreditar el dominio (después de aprobar K.5.15)
+## K.5.16 — Acreditar el dominio y comprobar la actualización legal
 
-Seguir K.5.6. En Search Console, intentar una propiedad del prefijo de URL https://juanppdev.github.io/ClipForgeAI-Releases/. Si ofrece verificación por HTML, publicar exactamente el archivo que proporciona Google bajo /docs y verificarlo. La propiedad de prefijo no garantiza que Google OAuth acepte juanppdev.github.io como dominio autorizado: si el flujo requiere un dominio que no puedas acreditar, usar uno propio bajo tu control. No confundir la URL de portada y el dominio autorizado (sin ruta).
+Se puede acreditar el dominio sin activar OAuth en producción. Seguir K.5.6 para publicar los textos actualizados cuando estén completos. En Search Console, intentar una propiedad del prefijo de URL https://juanppdev.github.io/ClipForgeAI-Releases/. Si ofrece verificación por HTML, publicar exactamente el archivo que proporciona Google bajo /docs y verificarlo. La propiedad de prefijo no garantiza que Google OAuth acepte juanppdev.github.io como dominio autorizado: si el flujo requiere un dominio que no puedas acreditar, usar uno propio bajo tu control. No confundir la URL de portada y el dominio autorizado (sin ruta).
 
 ## K.5.17 — Preparar la marca y el cliente de ensayo
 
